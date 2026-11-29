@@ -3,7 +3,7 @@
 {
   services.mpd = {
     enable = true;
-    musicDirectory = "/home/theophile/Documents/sync/music";
+    musicDirectory = "/home/theophile/Music";
     extraConfig = ''
       		  audio_output {
       			type "pipewire"

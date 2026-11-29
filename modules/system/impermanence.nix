@@ -90,6 +90,7 @@ in
         "backups"
         "Documents"
         "Downloads"
+        "Desktop"
         "Pictures"
         {
           directory = ".gnupg";
