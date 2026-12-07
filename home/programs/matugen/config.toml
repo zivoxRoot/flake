@@ -12,7 +12,7 @@ output_path = '~/.local/state/quickshell-config/colors.json'
 [templates.bulb]
 input_path = './templates/bulb.txt'
 output_path = '~/.cache/matugen-bulb'
-post_hook = 'wiz hex "$(cat $HOME/.cache/matugen-bulb)" 60'
+post_hook = 'wiz sync'
 
 [templates.neovim]
 input_path = "./templates/nvim-colors.json"
